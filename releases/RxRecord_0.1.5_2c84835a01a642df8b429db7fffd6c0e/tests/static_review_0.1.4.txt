@@ -1,0 +1,1 @@
+Passed: six unaffected application source modules byte-identical; previous ZIP byte-identical; filter integration and inclusive predicates present; updater exclusive creation, verified copies and no destructive commands inspected. No C# compiler, PowerShell runtime or Windows execution available; no runtime checks performed.

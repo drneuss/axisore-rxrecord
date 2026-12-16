@@ -1,0 +1,4 @@
+Changed from original package: RadRecord_Update_Existing.ps1, tests/LayoutSmoke.cs, tests/ConsolidatedSmoke.cs, source/Dialogs.cs, source/Storage.cs, source/ScanIntake.cs, source/Branding.cs, source/WorkspaceMode.cs, source/Main.cs, source/InterfaceTips.cs
+New: source/PrescriptionDay.cs
+Lexical delimiter checks across source/tests: passed.
+No compiler or Windows runtime available. ConsolidatedSmoke and LayoutSmoke added assertions, not executed.

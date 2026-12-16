@@ -1,0 +1,7 @@
+Preparation checks
+C# lexical token and delimiter check: 33 files, passed (NOT compiler).
+Independent Python model vs event-history oracle: 40000 observations, passed (NOT actual C#).
+Predecessor preservation: 11 changed originals byte-identical in archive; 107 prior files unchanged.
+Branding assets byte-identical.
+Regression gate and synthetic test call retained.
+C# runtime, actual WinForms and GUI test: NOT executed.

@@ -1,0 +1,47 @@
+RxRecord 0.1.1 — one-click scanner profile update
+Experimental - Not for Clinical Use
+
+UPGRADE: close RxRecord; extract this package outside the installed application;
+run RxRecord_Update_Existing.bat and select the existing RxRecord installation.
+Do not select another branch. The new version uses the original repository and
+settings. Previous binaries and launchers remain. Use the newly generated launcher.
+
+SCANNER SETTINGS: click Scanner settings once. Choose scanner and source; select
+colour, DPI, full available area/A4/Letter/custom millimetres, and BMP/JPEG/PNG/TIFF.
+Optional brightness and contrast can be set where the driver exposes them. Save
+validates the properties against the connected device without acquiring a scan.
+The first SCAN NOW also opens setup if necessary; it then proceeds to acquisition.
+Thereafter SCAN NOW connects by the saved Windows WIA identity and reapplies the
+profile on every scan. A uniquely named source on that same device can be recovered
+if its item ID changes. There is no WIA CommonDialog call. An unavailable scanner
+produces a message and retains the profile. Reconnect and retry; if Windows
+assigns a new device identity, explicitly reselect it. No fallback to another device.
+Printer configuration remains independent. Monitoring and prescription acceptance
+are unchanged. Folder monitoring remains available for non-WIA scanners.
+
+LIMITS: WIA driver must expose compatible programmable root-level scan items and
+properties. Driver-specific restrictions/errors may occur. Direct transfer is not
+cancellable through WIA Automation; the modal progress surface remains responsive
+while an STA worker acquires the image. Driver hang/timeout handling and ADF batch/
+duplex workflows are not implemented. Full area uses the driver's extent range (or
+current extent if range is not available) at setup and saves the actual requested
+pixel dimensions. Drivers that coerce required values cause a clear error rather
+than a silent change. Brightness/contrast left unchecked use driver settings.
+When a driver returns another image format, preserve the original and produce a
+separate verified single-frame conversion. Multi-frame mismatches require manual
+import of the retained original. Conversion may change compression/metadata.
+
+VERIFICATION: source changes checked against parent, all modified parent files
+retained byte-for-byte in docs/scan_previous. Synthetic profile persistence test
+added to existing preflight; Rx also runs its standalone GUI construction test.
+No compiler or Windows/WIA environment available here: tests not executed, no
+physical scanner, Win7, or driver-reconnect testing. Acceptance review incomplete.
+No clinical data accessed or altered. No new dependencies. Existing S1/T1 branches
+remain separate. No claim of full release readiness.
+
+Parent: Axisore_RxRecord_0.1.0_Standalone.zip
+SHA-256: 97d3a27e33974202e76e1365b28c5069aaa4c39c326789486238c3922f507b91
+Changed parent files: tests/RxWorkspaceSmoke.cs, tests/ConsolidatedSmoke.cs, source/InterfaceTips.cs, source/WorkspaceMode.cs, source/IntakeControls.cs, source/Branding.cs, source/BranchIdentity.cs, source/Main.cs, source/Storage.cs
+API references:
+https://learn.microsoft.com/en-us/previous-versions/windows/desktop/wiaaut/-wiaaut-iitem-transfer
+https://learn.microsoft.com/en-us/previous-versions/windows/desktop/wia/-wia-wia-property-constant-definitions

@@ -1,0 +1,7 @@
+source/Dialogs.cs: lexical tokenisation and delimiter balance PASS
+source/Main.cs: lexical tokenisation and delimiter balance PASS
+source/Operations.cs: lexical tokenisation and delimiter balance PASS
+source/Storage.cs: lexical tokenisation and delimiter balance PASS
+source/Zip.cs: lexical tokenisation and delimiter balance PASS
+tests/Smoke.cs: lexical tokenisation and delimiter balance PASS
+Not a compilation, syntax parser, or functional test.

@@ -1,0 +1,6 @@
+C# lexical delimiter/token checks passed (not compilation).
+Unrelated source modules byte-identical to v0.1.4.
+Previous v0.1.4 package retained byte-identical.
+Static integration checks: master menu, five actions, DOCX delegation, updater version and wildcard compilation.
+Independently inspected all 19 earlier DOCX files: legacy signature matches. No C# generation or Word rendering executed.
+Windows backup/format test harness included but not executed: no C# compiler/runtime available.

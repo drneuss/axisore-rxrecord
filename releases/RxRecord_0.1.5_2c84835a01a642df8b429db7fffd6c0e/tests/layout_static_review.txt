@@ -1,0 +1,2 @@
+PASS: unchanged Storage, Operations, ZIP source compared byte-for-byte to previous version; unaffected MainForm handlers unchanged; balanced lexical delimiters.
+NOT RUN: compilation, actual WinForms layout smoke test, runtime or clinical acceptance.

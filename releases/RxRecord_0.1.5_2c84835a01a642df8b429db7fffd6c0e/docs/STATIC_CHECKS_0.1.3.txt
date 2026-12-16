@@ -1,0 +1,1 @@
+Lexical delimiter/literal scan: 41 C# files passed. Archive backend call sites and updater dependency gate checked. DOCX ZIP implementation unchanged byte-for-byte. 13 changed originals verified exact. Actual compiler, 7-Zip runtime and Windows checks unavailable. No runtime claim.

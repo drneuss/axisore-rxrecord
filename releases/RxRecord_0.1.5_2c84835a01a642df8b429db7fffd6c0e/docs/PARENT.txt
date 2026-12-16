@@ -1,0 +1,3 @@
+Parent: Axisore_RadRecord_0.1.23_Intake_Controls.zip
+SHA256: 7dd2306102615ca90da36576fdc75f1dbcf12990ff87180f9907c68cace996a4
+Original archive is untouched and retained separately; no recursive bundling. Changed upstream source retained in previous_source. Other source and tests copied unchanged.

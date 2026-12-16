@@ -1,0 +1,23 @@
+source/AttachmentActions.cs: lexical delimiter check PASS
+source/AuditHistory.cs: lexical delimiter check PASS
+source/Backup.cs: lexical delimiter check PASS
+source/Dialogs.cs: lexical delimiter check PASS
+source/DocxFormats.cs: lexical delimiter check PASS
+source/FormatManager.cs: lexical delimiter check PASS
+source/Main.cs: lexical delimiter check PASS
+source/Operations.cs: lexical delimiter check PASS
+source/PatientActions.cs: lexical delimiter check PASS
+source/Printing.cs: lexical delimiter check PASS
+source/RecordFilters.cs: lexical delimiter check PASS
+source/SelectionKeys.cs: lexical delimiter check PASS
+source/Storage.cs: lexical delimiter check PASS
+source/Zip.cs: lexical delimiter check PASS
+tests/AuditSmoke.cs: lexical delimiter check PASS
+tests/BackupFormatSmoke.cs: lexical delimiter check PASS
+tests/FilterSmoke.cs: lexical delimiter check PASS
+tests/FormatManagerSmoke.cs: lexical delimiter check PASS
+tests/LayoutSmoke.cs: lexical delimiter check PASS
+tests/Smoke.cs: lexical delimiter check PASS
+tests/WorkflowSmoke.cs: lexical delimiter check PASS
+Previous 0.1.6 ZIP byte-for-byte preserved.
+No compilation, Windows execution, or functional tests performed.

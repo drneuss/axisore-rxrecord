@@ -1,0 +1,2 @@
+PASS: lexical delimiter balance in 39 C# files; exact parent file preservation; direct WIA transfer call wired to Scan Now; no native acquisition dialogue calls in active source; settings persistence wiring, updater regression gate and branch destination checks; independent pixel conversion calculation.
+NOT RUN: compilation, C# tests, PowerShell, WinForms, WIA, scanner reboot or reconnection.

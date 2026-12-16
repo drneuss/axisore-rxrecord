@@ -1,0 +1,5 @@
+Lexical delimiter balance passed for 25 C# sources/tests (Pygments, not C# compilation).
+[('AttachmentActions.cs', 0), ('AuditHistory.cs', 0), ('Backup.cs', 0), ('Dialogs.cs', 0), ('DocxFormats.cs', 0), ('ExamPlanning.cs', 0), ('FormatManager.cs', 0), ('Main.cs', 0), ('Operations.cs', 0), ('PatientActions.cs', 0), ('Printing.cs', 0), ('RecordFilters.cs', 0), ('RecordIndex.cs', 0), ('SelectionKeys.cs', 0), ('Storage.cs', 0), ('WordPreview.cs', 0), ('Zip.cs', 0), ('AuditSmoke.cs', 0), ('BackupFormatSmoke.cs', 0), ('ConsolidatedSmoke.cs', 0), ('FilterSmoke.cs', 0), ('FormatManagerSmoke.cs', 0), ('LayoutSmoke.cs', 0), ('Smoke.cs', 0), ('WorkflowSmoke.cs', 0)]
+Prior ZIP SHA-256 identity confirmed.
+Targeted static source assertions passed.
+No C# compiler, Windows, Word, GUI, or printer tests executed here.

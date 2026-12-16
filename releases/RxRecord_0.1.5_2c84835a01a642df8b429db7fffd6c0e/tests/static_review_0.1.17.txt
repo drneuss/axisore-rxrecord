@@ -1,0 +1,2 @@
+Lexical delimiter checks passed for all C# files. Python regex cross-check passed for reported folder and prefix/suffix examples; not actual C# execution. Earlier synthetic DICOM ZIP checked. Original 0.1.16 archive byte-identical. Changed files: RadRecord_Update_Existing.ps1, START_HERE_0.1.17.txt, docs/CHANGELOG_0.1.17.txt, docs/ACCEPTANCE_0.1.17.txt, tests/ConsolidatedSmoke.cs, source/InterfaceTips.cs, source/Main.cs, source/AttachmentActions.cs, source/DicomFolderMatching.cs
+Windows compilation and preflight execution unverified.

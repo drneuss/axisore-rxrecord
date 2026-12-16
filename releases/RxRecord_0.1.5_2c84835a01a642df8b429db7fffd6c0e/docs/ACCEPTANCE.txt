@@ -1,0 +1,8 @@
+Acceptance review — RxRecord 0.1.0
+A/E: branch startup uses only prescription workspace; full controls not attached. Inherited daily list, scan intake and optional controls reused. Source inspection only; graphical execution not yet verified.
+B/F: parent untouched; isolated repository; versioned builds; historical data preservation inherited. Runtime recovery not verified. No destructive cleanup introduced.
+C: portable relative application root, x86 compiler selection, no runtime installation. Win7 RTM + .NET 4.0 was previously user-tested for ordinary RadRecord, NOT this branch. Target compatibility unverified.
+D: shared modules retained; full UI not constructed; no independent smaller backend or persistent index implemented. PDF depends on locally installed handler, WIA on driver.
+G: preflight compiles and executes inherited consolidated tests plus branch identity test and dedicated UI construction test on Windows prior to publication. Not executed in this Linux environment. Physical scanning, printing, PDF handler, real workload and runtime crash recovery not verified.
+H: original branch security limitations retained. Not DPDP-compliance certification or security-hardening release.
+I: independent package, source, tests, instructions and previous changed source retained; no recursive upstream ZIP. No compiled executable supplied because Windows compiler unavailable. All 51 provisions remain applicable; acceptance NOT passed.

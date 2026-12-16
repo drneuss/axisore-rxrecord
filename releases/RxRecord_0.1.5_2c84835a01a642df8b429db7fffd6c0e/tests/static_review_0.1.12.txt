@@ -1,0 +1,1 @@
+Lexical delimiter balance checked in 28 C# source/test files. Required field references present in eight modules. Previous package SHA-256 identical. These are static checks only; no C# compilation, GUI, runtime or regression execution here.
